@@ -1,0 +1,239 @@
+/* assets/style.css */
+
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor general reutilizable */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Contenedor centrado para formularios como login y registro */
+.form-container, .login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px 25px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    text-align: center; /* Centra todo dentro */
+}
+
+.login-container img {
+    max-width: 150px;
+    margin-bottom: 25px;
+    display: inline-block;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="email"],
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.error {
+    color: #d93025;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.success {
+    color: #28a745;
+    text-align: center;
+    margin-top: 10px;
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+p a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* Cuadro de estudiantes */
+.cuadro-estudiantes {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.cuadro-estudiantes table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cuadro-estudiantes th, .cuadro-estudiantes td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.cuadro-estudiantes th {
+    background-color: #3f51b5;
+    color: white;
+}
+
+.cuadro-estudiantes tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* Tabla de horario */
+table.horario {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table.horario th, table.horario td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+table.horario th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+table.horario tr:nth-child(even) td {
+    background-color: #e8f0fe;
+}
+
+/* Sidebar y layout */
+
+.wrapper {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #34495e; /* azul oscuro */
+    color: white;
+    padding-top: 20px;
+    box-sizing: border-box;
+    transition: width 0.3s ease;
+    overflow: hidden;
+    font-weight: 600;
+}
+
+.sidebar.collapsed {
+    width: 50px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin: 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    background-color: #2c3e50; /* azul más oscuro al pasar */
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    outline: none;
+    user-select: none;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 40px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.logout-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logout-link:hover {
+    text-decoration: underline;
+}
